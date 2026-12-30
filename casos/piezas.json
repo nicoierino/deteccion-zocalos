@@ -1,0 +1,184 @@
+[
+  {
+    "id": "2102612090326377521",
+    "anunciante": "acai",
+    "descripcion": "acai zoc",
+    "alta": "2026-12-09",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102611270325517321",
+    "anunciante": "aeropuertos argentina",
+    "descripcion": "aeropuertos black week",
+    "alta": "2026-11-27",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102608200318046721",
+    "anunciante": "bco pcia mostaza",
+    "descripcion": "bco pcia mostaza zoc",
+    "alta": "2026-08-20",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102507010289301221",
+    "anunciante": "cronista",
+    "descripcion": "cronista",
+    "alta": "2025-07-01",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102510210297263821",
+    "anunciante": "cronista",
+    "descripcion": "cronista zoc",
+    "alta": "2025-10-21",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102603200307219721",
+    "anunciante": "cronista",
+    "descripcion": "cronista zoc",
+    "alta": "2026-03-20",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102609230320637521",
+    "anunciante": "cronista",
+    "descripcion": "el cronista zoc",
+    "alta": "2026-09-23",
+    "tieneVideo": false
+  },
+  {
+    "id": "2102611170324737221",
+    "anunciante": "cronista",
+    "descripcion": "cronista",
+    "alta": "2026-11-17",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102612170326966421",
+    "anunciante": "cronista",
+    "descripcion": "cronista",
+    "alta": "2026-12-17",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102606110313145621",
+    "anunciante": "dermaglos",
+    "descripcion": "dermaglos",
+    "alta": "2026-06-11",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102612140326725521",
+    "anunciante": "dermaglos",
+    "descripcion": "dermaglos solar zoc 21 dic",
+    "alta": "2026-12-14",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102611250325317321",
+    "anunciante": "despegar",
+    "descripcion": "despegar zoc black",
+    "alta": "2026-11-25",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102606100313046721",
+    "anunciante": "gancia sqp",
+    "descripcion": "gancia sqp zoc",
+    "alta": "2026-06-10",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102611260325437021",
+    "anunciante": "georgalos",
+    "descripcion": "georgalos nucrem zoc",
+    "alta": "2026-11-26",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102611270325511321",
+    "anunciante": "georgalos",
+    "descripcion": "georgalos fiestas zoc",
+    "alta": "2026-11-27",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102609230320636121",
+    "anunciante": "mercado libre",
+    "descripcion": "mercado libre zoc ddm",
+    "alta": "2026-09-23",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102610080321764721",
+    "anunciante": "mercado libre",
+    "descripcion": "meli lamregalo zoc 14oct",
+    "alta": "2026-10-08",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102611040323807221",
+    "anunciante": "mercado libre",
+    "descripcion": "meli dobleuno 11nov",
+    "alta": "2026-11-04",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102611240325228121",
+    "anunciante": "mercado libre",
+    "descripcion": "mercado libre zoc black",
+    "alta": "2026-11-24",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102612100326450721",
+    "anunciante": "mercado libre",
+    "descripcion": "mercado libre zoc",
+    "alta": "2026-12-10",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102612090326376821",
+    "anunciante": "pigmento",
+    "descripcion": "pigmento zoc",
+    "alta": "2026-12-09",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102611200325027121",
+    "anunciante": "rafting",
+    "descripcion": "rafting zoc",
+    "alta": "2026-11-20",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102609040319241221",
+    "anunciante": "sportclub",
+    "descripcion": "sportclub zoc",
+    "alta": "2026-09-04",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102611270325530821",
+    "anunciante": "sportclub",
+    "descripcion": "sportclub zoc",
+    "alta": "2026-11-27",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102612290327709121",
+    "anunciante": "sportclub",
+    "descripcion": "sportclub",
+    "alta": "2026-12-29",
+    "tieneVideo": true
+  },
+  {
+    "id": "2102510060296205121",
+    "anunciante": "ypf a puro",
+    "descripcion": "ypf zoc a puro",
+    "alta": "2025-10-06",
+    "tieneVideo": true
+  }
+]

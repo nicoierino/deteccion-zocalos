@@ -1,0 +1,563 @@
+[
+  {
+    "id": "2026-11-03-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-11-03T17:50:30",
+      "hasta": "2026-11-03T19:05:00"
+    },
+    "pieza": "2102609230320637521",
+    "fragmento": null,
+    "esperado": {
+      "veredicto": "NO COMPROBABLE",
+      "pieza": null,
+      "hora": null
+    },
+    "horaSegunMediaInbox": null
+  },
+  {
+    "id": "2026-12-01-aeropuertos",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-01T16:30:00",
+      "hasta": "2026-12-01T17:54:48"
+    },
+    "pieza": "2102611270325517321",
+    "fragmento": {
+      "archivo": "2026-12-01-aeropuertos.mp4",
+      "inicio": "2026-12-01T16:42:53.352"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611270325517321",
+      "hora": "2026-12-01T16:43:15.732"
+    },
+    "horaSegunMediaInbox": "2026-12-01T16:43:17"
+  },
+  {
+    "id": "2026-12-01-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-01T17:53:18",
+      "hasta": "2026-12-01T19:00:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-01-cronista.mp4",
+      "inicio": "2026-12-01T18:59:12.811"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-01T18:59:42.656"
+    },
+    "horaSegunMediaInbox": "2026-12-01T18:59:44"
+  },
+  {
+    "id": "2026-12-01-rafting",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-01T23:00:16",
+      "hasta": "2026-12-02T00:00:00"
+    },
+    "pieza": "2102611200325027121",
+    "fragmento": {
+      "archivo": "2026-12-01-rafting.mp4",
+      "inicio": "2026-12-01T23:49:20.433"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611200325027121",
+      "hora": "2026-12-01T23:49:42.858"
+    },
+    "horaSegunMediaInbox": null
+  },
+  {
+    "id": "2026-12-02-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-02T17:49:40",
+      "hasta": "2026-12-02T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": null,
+    "esperado": {
+      "veredicto": "NO ENCONTRADA",
+      "pieza": null,
+      "hora": null
+    },
+    "horaSegunMediaInbox": null
+  },
+  {
+    "id": "2026-12-02-rafting",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-02T23:00:59",
+      "hasta": "2026-12-03T00:02:57"
+    },
+    "pieza": "2102611200325027121",
+    "fragmento": {
+      "archivo": "2026-12-02-rafting.mp4",
+      "inicio": "2026-12-02T23:52:06.977"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611200325027121",
+      "hora": "2026-12-02T23:52:29.832"
+    },
+    "horaSegunMediaInbox": null
+  },
+  {
+    "id": "2026-12-03-sportclub",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-03T16:30:00",
+      "hasta": "2026-12-03T17:55:52"
+    },
+    "pieza": "2102611270325530821",
+    "fragmento": {
+      "archivo": "2026-12-03-sportclub.mp4",
+      "inicio": "2026-12-03T17:02:06.411"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611270325530821",
+      "hora": "2026-12-03T17:02:34.141"
+    },
+    "horaSegunMediaInbox": "2026-12-03T17:02:36"
+  },
+  {
+    "id": "2026-12-03-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-03T17:54:22",
+      "hasta": "2026-12-03T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-03-cronista.mp4",
+      "inicio": "2026-12-03T18:28:42.473"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-03T18:29:05.498"
+    },
+    "horaSegunMediaInbox": "2026-12-03T18:29:07"
+  },
+  {
+    "id": "2026-12-04-rafting",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-04T16:30:00",
+      "hasta": "2026-12-04T17:55:34"
+    },
+    "pieza": "2102611200325027121",
+    "fragmento": {
+      "archivo": "2026-12-04-rafting.mp4",
+      "inicio": "2026-12-04T17:22:47.893"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611200325027121",
+      "hora": "2026-12-04T17:23:14.118"
+    },
+    "horaSegunMediaInbox": null
+  },
+  {
+    "id": "2026-12-04-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-04T17:54:04",
+      "hasta": "2026-12-04T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-04-cronista.mp4",
+      "inicio": "2026-12-04T18:30:04.786"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-04T18:30:15.536"
+    },
+    "horaSegunMediaInbox": "2026-12-04T18:30:17"
+  },
+  {
+    "id": "2026-12-07-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-07T17:50:14",
+      "hasta": "2026-12-07T19:02:22"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-07-cronista.mp4",
+      "inicio": "2026-12-07T18:37:28.430"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-07T18:37:54.980"
+    },
+    "horaSegunMediaInbox": "2026-12-07T18:37:57"
+  },
+  {
+    "id": "2026-12-08-sportclub",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-08T16:30:00",
+      "hasta": "2026-12-08T17:45:00"
+    },
+    "pieza": "2102611270325530821",
+    "fragmento": {
+      "archivo": "2026-12-08-sportclub.mp4",
+      "inicio": "2026-12-08T17:20:29.567"
+    },
+    "esperado": {
+      "veredicto": "OTRA PIEZA",
+      "pieza": "2102609040319241221",
+      "hora": "2026-12-08T17:20:57.922"
+    },
+    "horaSegunMediaInbox": "2026-12-08T17:20:59"
+  },
+  {
+    "id": "2026-12-08-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-08T17:45:00",
+      "hasta": "2026-12-08T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-08-cronista.mp4",
+      "inicio": "2026-12-08T18:51:29.990"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-08T18:51:53.615"
+    },
+    "horaSegunMediaInbox": "2026-12-08T18:51:55"
+  },
+  {
+    "id": "2026-12-09-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-09T17:50:49",
+      "hasta": "2026-12-09T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-09-cronista.mp4",
+      "inicio": "2026-12-09T18:53:27.599"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-09T18:53:50.519"
+    },
+    "horaSegunMediaInbox": "2026-12-09T18:53:53"
+  },
+  {
+    "id": "2026-12-10-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-10T17:50:14",
+      "hasta": "2026-12-10T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-10-cronista.mp4",
+      "inicio": "2026-12-10T18:38:45.660"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-10T18:39:07.910"
+    },
+    "horaSegunMediaInbox": "2026-12-10T18:39:10"
+  },
+  {
+    "id": "2026-12-11-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-11T17:48:49",
+      "hasta": "2026-12-11T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-11-cronista.mp4",
+      "inicio": "2026-12-11T18:46:55.246"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-11T18:47:17.336"
+    },
+    "horaSegunMediaInbox": null
+  },
+  {
+    "id": "2026-12-14-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-14T17:48:58",
+      "hasta": "2026-12-14T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-14-cronista.mp4",
+      "inicio": "2026-12-14T18:52:58.387"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-14T18:53:20.542"
+    },
+    "horaSegunMediaInbox": "2026-12-14T18:53:26"
+  },
+  {
+    "id": "2026-12-15-sportclub",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-15T16:30:00",
+      "hasta": "2026-12-15T17:52:12"
+    },
+    "pieza": "2102611270325530821",
+    "fragmento": {
+      "archivo": "2026-12-15-sportclub.mp4",
+      "inicio": "2026-12-15T17:01:09.188"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611270325530821",
+      "hora": "2026-12-15T17:01:33.188"
+    },
+    "horaSegunMediaInbox": "2026-12-15T17:01:35"
+  },
+  {
+    "id": "2026-12-15-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-15T17:50:42",
+      "hasta": "2026-12-15T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-15-cronista.mp4",
+      "inicio": "2026-12-15T18:51:01.776"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-15T18:51:22.136"
+    },
+    "horaSegunMediaInbox": "2026-12-15T18:51:24"
+  },
+  {
+    "id": "2026-12-16-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-16T17:51:15",
+      "hasta": "2026-12-16T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-16-cronista.mp4",
+      "inicio": "2026-12-16T18:55:37.580"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-16T18:56:03.830"
+    },
+    "horaSegunMediaInbox": "2026-12-16T18:56:06"
+  },
+  {
+    "id": "2026-12-17-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-17T17:51:43",
+      "hasta": "2026-12-17T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-17-cronista.mp4",
+      "inicio": "2026-12-17T18:58:39.770"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-17T18:59:06.770"
+    },
+    "horaSegunMediaInbox": "2026-12-17T18:59:09"
+  },
+  {
+    "id": "2026-12-18-sportclub",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-18T16:30:00",
+      "hasta": "2026-12-18T17:52:22"
+    },
+    "pieza": "2102611270325530821",
+    "fragmento": {
+      "archivo": "2026-12-18-sportclub.mp4",
+      "inicio": "2026-12-18T17:15:38.877"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611270325530821",
+      "hora": "2026-12-18T17:16:02.127"
+    },
+    "horaSegunMediaInbox": "2026-12-18T17:16:04"
+  },
+  {
+    "id": "2026-12-18-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-18T17:50:52",
+      "hasta": "2026-12-18T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-18-cronista.mp4",
+      "inicio": "2026-12-18T18:59:02.187"
+    },
+    "esperado": {
+      "veredicto": "OTRA PIEZA",
+      "pieza": "2102612170326966421",
+      "hora": "2026-12-18T18:59:22.822"
+    },
+    "horaSegunMediaInbox": "2026-12-18T18:59:24"
+  },
+  {
+    "id": "2026-12-21-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-21T17:52:16",
+      "hasta": "2026-12-21T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": null,
+    "esperado": {
+      "veredicto": "NO ENCONTRADA",
+      "pieza": null,
+      "hora": null
+    },
+    "horaSegunMediaInbox": null
+  },
+  {
+    "id": "2026-12-22-sportclub",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-22T16:30:00",
+      "hasta": "2026-12-22T17:47:54"
+    },
+    "pieza": "2102611270325530821",
+    "fragmento": {
+      "archivo": "2026-12-22-sportclub.mp4",
+      "inicio": "2026-12-22T17:23:35.933"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611270325530821",
+      "hora": "2026-12-22T17:23:58.308"
+    },
+    "horaSegunMediaInbox": "2026-12-22T17:24:00"
+  },
+  {
+    "id": "2026-12-22-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-22T17:46:24",
+      "hasta": "2026-12-22T19:02:40"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-22-cronista.mp4",
+      "inicio": "2026-12-22T18:58:30.800"
+    },
+    "esperado": {
+      "veredicto": "DETECTADA",
+      "pieza": "2102611170324737221",
+      "hora": "2026-12-22T18:58:58.180"
+    },
+    "horaSegunMediaInbox": "2026-12-22T18:58:54"
+  },
+  {
+    "id": "2026-12-23-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-23T17:50:39",
+      "hasta": "2026-12-23T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-23-cronista.mp4",
+      "inicio": "2026-12-23T18:30:41.785"
+    },
+    "esperado": {
+      "veredicto": "OTRA PIEZA",
+      "pieza": "2102612170326966421",
+      "hora": "2026-12-23T18:31:11.535"
+    },
+    "horaSegunMediaInbox": "2026-12-23T18:31:13"
+  },
+  {
+    "id": "2026-12-24-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-24T17:53:30",
+      "hasta": "2026-12-24T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-24-cronista.mp4",
+      "inicio": "2026-12-24T18:57:51.124"
+    },
+    "esperado": {
+      "veredicto": "OTRA PIEZA",
+      "pieza": "2102612170326966421",
+      "hora": "2026-12-24T18:58:11.624"
+    },
+    "horaSegunMediaInbox": "2026-12-24T18:58:13"
+  },
+  {
+    "id": "2026-12-25-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-25T17:41:36",
+      "hasta": "2026-12-25T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-25-cronista.mp4",
+      "inicio": "2026-12-25T18:49:23.688"
+    },
+    "esperado": {
+      "veredicto": "OTRA PIEZA",
+      "pieza": "2102612170326966421",
+      "hora": "2026-12-25T18:49:49.188"
+    },
+    "horaSegunMediaInbox": "2026-12-25T18:49:51"
+  },
+  {
+    "id": "2026-12-28-cronista",
+    "senal": "América TV",
+    "ventana": {
+      "desde": "2026-12-28T17:45:00",
+      "hasta": "2026-12-28T19:05:00"
+    },
+    "pieza": "2102611170324737221",
+    "fragmento": {
+      "archivo": "2026-12-28-cronista.mp4",
+      "inicio": "2026-12-28T18:57:56.039"
+    },
+    "esperado": {
+      "veredicto": "OTRA PIEZA",
+      "pieza": "2102612170326966421",
+      "hora": "2026-12-28T18:58:18.384"
+    },
+    "horaSegunMediaInbox": "2026-12-28T18:58:20"
+  }
+]
