@@ -18,7 +18,8 @@ const esquemaDePieza = z.strictObject({
 
 const esquemaDeCaso = z.strictObject({
   id: z.string().regex(/^[\w-]+$/),
-  senal: z.string().min(1),
+  idEmpresa: z.int().min(1),
+  idSenal: z.int().min(1),
   ventana: z.strictObject({ desde: fechaYHora, hasta: fechaYHora }).refine(({ desde, hasta }) => desde < hasta, 'La ventana termina antes de empezar'),
   pieza: id,
   fragmento: z.strictObject({ archivo: nombreDeVideo, inicio: fechaYHora }).nullable(),

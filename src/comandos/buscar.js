@@ -10,13 +10,20 @@ import { MINIMO_DUDOSA } from '../deteccion/veredicto.js';
 import { cargarPiezas } from './cargarPiezas.js';
 
 export const opciones = /** @type {const} */ ({
+  empresa: { type: 'string', default: '1' },
+  senal: { type: 'string', default: '1' },
   pieza: { type: 'string' },
   desde: { type: 'string' },
   hasta: { type: 'string' },
 });
 
-const esquema = z.object({ pieza: z.string().min(1), desde: z.iso.datetime({ local: true }), hasta: z.iso.datetime({ local: true }) })
-  .refine(({ desde, hasta }) => desde < hasta, 'El rango termina antes de empezar');
+const esquema = z.object({
+  empresa: z.coerce.number().int().min(1),
+  senal: z.coerce.number().int().min(1),
+  pieza: z.string().min(1),
+  desde: z.iso.datetime({ local: true }),
+  hasta: z.iso.datetime({ local: true }),
+}).refine(({ desde, hasta }) => desde < hasta, 'El rango termina antes de empezar');
 
 /**
  * Todas las apariciones de una pieza en un rango del que ya se tiene la huella.
@@ -24,14 +31,14 @@ const esquema = z.object({ pieza: z.string().min(1), desde: z.iso.datetime({ loc
  * @param {unknown} valores
  */
 export async function ejecutar({ configuracion }, valores) {
-  const { pieza: id, desde, hasta } = validar(esquema, valores, 'Opciones de buscar');
+  const { empresa: idEmpresa, senal: idSenal, pieza: id, desde, hasta } = validar(esquema, valores, 'Opciones de buscar');
   const { porId } = await leerCatalogo(RUTAS);
   const ficha = porId.get(id);
   if (!ficha?.tieneVideo) {
     throw new ErrorOperativo('PIEZA_DESCONOCIDA', `No está el video de la pieza ${id}`);
   }
   const [aire, cargadas] = await Promise.all([
-    leerAire(RUTAS.huellas, { desde: aMilisegundos(desde), hasta: aMilisegundos(hasta) }),
+    leerAire(RUTAS.huellas, { idEmpresa, idSenal }, { desde: aMilisegundos(desde), hasta: aMilisegundos(hasta) }),
     cargarPiezas(configuracion, [ficha]),
   ]);
   const comienzo = performance.now();

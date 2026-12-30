@@ -1,7 +1,8 @@
 [
   {
     "id": "2026-11-03-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-11-03T17:50:30",
       "hasta": "2026-11-03T19:05:00"
@@ -17,7 +18,8 @@
   },
   {
     "id": "2026-12-01-aeropuertos",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-01T16:30:00",
       "hasta": "2026-12-01T17:54:48"
@@ -36,7 +38,8 @@
   },
   {
     "id": "2026-12-01-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-01T17:53:18",
       "hasta": "2026-12-01T19:00:00"
@@ -55,7 +58,8 @@
   },
   {
     "id": "2026-12-01-rafting",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-01T23:00:16",
       "hasta": "2026-12-02T00:00:00"
@@ -74,7 +78,8 @@
   },
   {
     "id": "2026-12-02-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-02T17:49:40",
       "hasta": "2026-12-02T19:05:00"
@@ -90,7 +95,8 @@
   },
   {
     "id": "2026-12-02-rafting",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-02T23:00:59",
       "hasta": "2026-12-03T00:02:57"
@@ -109,7 +115,8 @@
   },
   {
     "id": "2026-12-03-sportclub",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-03T16:30:00",
       "hasta": "2026-12-03T17:55:52"
@@ -128,7 +135,8 @@
   },
   {
     "id": "2026-12-03-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-03T17:54:22",
       "hasta": "2026-12-03T19:05:00"
@@ -147,7 +155,8 @@
   },
   {
     "id": "2026-12-04-rafting",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-04T16:30:00",
       "hasta": "2026-12-04T17:55:34"
@@ -166,7 +175,8 @@
   },
   {
     "id": "2026-12-04-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-04T17:54:04",
       "hasta": "2026-12-04T19:05:00"
@@ -185,7 +195,8 @@
   },
   {
     "id": "2026-12-07-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-07T17:50:14",
       "hasta": "2026-12-07T19:02:22"
@@ -204,7 +215,8 @@
   },
   {
     "id": "2026-12-08-sportclub",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-08T16:30:00",
       "hasta": "2026-12-08T17:45:00"
@@ -223,7 +235,8 @@
   },
   {
     "id": "2026-12-08-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-08T17:45:00",
       "hasta": "2026-12-08T19:05:00"
@@ -242,7 +255,8 @@
   },
   {
     "id": "2026-12-09-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-09T17:50:49",
       "hasta": "2026-12-09T19:05:00"
@@ -261,7 +275,8 @@
   },
   {
     "id": "2026-12-10-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-10T17:50:14",
       "hasta": "2026-12-10T19:05:00"
@@ -280,7 +295,8 @@
   },
   {
     "id": "2026-12-11-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-11T17:48:49",
       "hasta": "2026-12-11T19:05:00"
@@ -299,7 +315,8 @@
   },
   {
     "id": "2026-12-14-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-14T17:48:58",
       "hasta": "2026-12-14T19:05:00"
@@ -318,7 +335,8 @@
   },
   {
     "id": "2026-12-15-sportclub",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-15T16:30:00",
       "hasta": "2026-12-15T17:52:12"
@@ -337,7 +355,8 @@
   },
   {
     "id": "2026-12-15-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-15T17:50:42",
       "hasta": "2026-12-15T19:05:00"
@@ -356,7 +375,8 @@
   },
   {
     "id": "2026-12-16-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-16T17:51:15",
       "hasta": "2026-12-16T19:05:00"
@@ -375,7 +395,8 @@
   },
   {
     "id": "2026-12-17-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-17T17:51:43",
       "hasta": "2026-12-17T19:05:00"
@@ -394,7 +415,8 @@
   },
   {
     "id": "2026-12-18-sportclub",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-18T16:30:00",
       "hasta": "2026-12-18T17:52:22"
@@ -413,7 +435,8 @@
   },
   {
     "id": "2026-12-18-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-18T17:50:52",
       "hasta": "2026-12-18T19:05:00"
@@ -432,7 +455,8 @@
   },
   {
     "id": "2026-12-21-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-21T17:52:16",
       "hasta": "2026-12-21T19:05:00"
@@ -448,7 +472,8 @@
   },
   {
     "id": "2026-12-22-sportclub",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-22T16:30:00",
       "hasta": "2026-12-22T17:47:54"
@@ -467,7 +492,8 @@
   },
   {
     "id": "2026-12-22-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-22T17:46:24",
       "hasta": "2026-12-22T19:02:40"
@@ -486,7 +512,8 @@
   },
   {
     "id": "2026-12-23-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-23T17:50:39",
       "hasta": "2026-12-23T19:05:00"
@@ -505,7 +532,8 @@
   },
   {
     "id": "2026-12-24-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-24T17:53:30",
       "hasta": "2026-12-24T19:05:00"
@@ -524,7 +552,8 @@
   },
   {
     "id": "2026-12-25-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-25T17:41:36",
       "hasta": "2026-12-25T19:05:00"
@@ -543,7 +572,8 @@
   },
   {
     "id": "2026-12-28-cronista",
-    "senal": "América TV",
+    "idEmpresa": 1,
+    "idSenal": 1,
     "ventana": {
       "desde": "2026-12-28T17:45:00",
       "hasta": "2026-12-28T19:05:00"

@@ -17,6 +17,7 @@ const AYUDA = `Uso: node src/principal.js <comando> [opciones]
             --controles    Busca además las piezas de los otros anunciantes
   buscar    Todas las apariciones de una pieza en un rango
             --pieza <id> --desde <fecha y hora> --hasta <fecha y hora>
+            --empresa <id> --senal <id>    América TV (1 y 1) si no se indican
 
 El resultado sale en JSON por la salida estándar. Códigos de salida: 0 bien, 1 algún caso no dio lo esperado, 2 error.
 `;

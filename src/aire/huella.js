@@ -12,7 +12,7 @@ import { decodificarCuadros } from '../video/ffmpeg.js';
 const comprimir = promisify(zlib.brotliCompress);
 const descomprimir = promisify(zlib.brotliDecompress);
 const CALIDAD_DE_COMPRESION = 5;
-const VERSION = 1;
+const VERSION = 2;
 /** Se guardan 5 bits por canal: el error máximo, 4, no pesa frente a la tolerancia de la comparación */
 const BITS_DESCARTADOS = 3;
 const CENTRO = 1 << (BITS_DESCARTADOS - 1);
@@ -22,7 +22,11 @@ const MAXIMO_DE_CUADROS = 3600 * CUADROS_POR_SEGUNDO_DEL_AIRE;
 
 const esquemaDelEncabezado = z.object({
   version: z.literal(VERSION),
+  idEmpresa: z.int().min(1),
+  idSenal: z.int().min(1),
+  archivoOrigen: z.string().min(1),
   inicio: z.iso.datetime({ local: true }),
+  duracion: z.number().positive(),
   columnas: z.literal(COLUMNAS),
   filas: z.literal(FILAS),
   cuadrosPorSegundo: z.literal(CUADROS_POR_SEGUNDO_DEL_AIRE),
@@ -31,23 +35,29 @@ const esquemaDelEncabezado = z.object({
 
 /**
  * @typedef {object} Huella Los puntos de la grilla de cada cuadro de un video del aire
+ * @property {number} idEmpresa
+ * @property {number} idSenal
+ * @property {string} archivoOrigen Nombre del video, sin la carpeta
  * @property {string} inicio Hora local del primer cuadro
+ * @property {number} duracion En segundos. Es la del video: el último cuadro puede quedar hasta medio segundo antes
  * @property {number} cantidad
  * @property {Uint8Array} cuadros RGB, un cuadro a continuación del otro
  */
 
 /**
- * @param {{ ffmpeg: string, archivo: string, inicio: string, desdeSegundo?: number }} pedido
+ * @param {{ ffmpeg: string, archivo: string, idEmpresa: number, idSenal: number, inicio: string, desdeSegundo?: number }} pedido
  * @returns {Promise<Huella>}
  */
-export async function generarHuella({ ffmpeg, archivo, inicio, desdeSegundo }) {
+export async function generarHuella({ ffmpeg, archivo, idEmpresa, idSenal, inicio, desdeSegundo }) {
   /** @type {Buffer[]} */
   const partes = [];
   const cantidad = await decodificarCuadros(
     { ffmpeg, archivo, desdeSegundo, filtro: filtroDeGrilla(CUADROS_POR_SEGUNDO_DEL_AIRE), bytesPorCuadro: BYTES_POR_CUADRO },
     (cuadro) => partes.push(Buffer.from(cuadro)),
   );
-  return { inicio, cantidad, cuadros: Buffer.concat(partes) };
+  return {
+    idEmpresa, idSenal, archivoOrigen: path.basename(archivo), inicio, duracion: cantidad / CUADROS_POR_SEGUNDO_DEL_AIRE, cantidad, cuadros: Buffer.concat(partes),
+  };
 }
 
 /**
@@ -55,9 +65,9 @@ export async function generarHuella({ ffmpeg, archivo, inicio, desdeSegundo }) {
  * @param {string} destino
  * @param {Huella} huella
  */
-export async function guardarHuella(destino, { inicio, cantidad, cuadros }) {
+export async function guardarHuella(destino, { cuadros, ...datos }) {
   const encabezado = Buffer.from(JSON.stringify({
-    version: VERSION, inicio, columnas: COLUMNAS, filas: FILAS, cuadrosPorSegundo: CUADROS_POR_SEGUNDO_DEL_AIRE, cantidad,
+    version: VERSION, ...datos, columnas: COLUMNAS, filas: FILAS, cuadrosPorSegundo: CUADROS_POR_SEGUNDO_DEL_AIRE,
   }));
   const largo = Buffer.alloc(LARGO_DEL_ENCABEZADO);
   largo.writeUInt32LE(encabezado.length);
@@ -84,13 +94,13 @@ export async function leerHuella(archivo) {
   try {
     const finDelEncabezado = LARGO_DEL_ENCABEZADO + contenido.readUInt32LE();
     const encabezado = JSON.parse(contenido.toString('utf8', LARGO_DEL_ENCABEZADO, finDelEncabezado));
-    const { inicio, cantidad } = validar(esquemaDelEncabezado, encabezado, 'Encabezado');
+    const { idEmpresa, idSenal, archivoOrigen, inicio, duracion, cantidad } = validar(esquemaDelEncabezado, encabezado, 'Encabezado');
     const bytes = cantidad * BYTES_POR_CUADRO;
     const cuerpo = await descomprimir(contenido.subarray(finDelEncabezado), { maxOutputLength: bytes });
     if (cuerpo.length !== bytes) {
       throw new RangeError(`Se esperaban ${bytes} bytes y hay ${cuerpo.length}`);
     }
-    return { inicio, cantidad, cuadros: decodificar(cuerpo) };
+    return { idEmpresa, idSenal, archivoOrigen, inicio, duracion, cantidad, cuadros: decodificar(cuerpo) };
   } catch (causa) {
     throw new ErrorOperativo('HUELLA_INVALIDA', `La huella está dañada o es de otra versión: ${archivo}`, { cause: causa });
   }

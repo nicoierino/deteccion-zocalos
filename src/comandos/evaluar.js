@@ -59,15 +59,15 @@ export async function ejecutar({ configuracion, registro }, valores) {
 }
 
 /** @param {Caso} caso */
-function leerPrograma({ ventana }) {
-  return leerAire(RUTAS.huellas, { desde: aMilisegundos(ventana.desde), hasta: aMilisegundos(ventana.hasta) });
+function leerPrograma({ idEmpresa, idSenal, ventana }) {
+  return leerAire(RUTAS.huellas, { idEmpresa, idSenal }, { desde: aMilisegundos(ventana.desde), hasta: aMilisegundos(ventana.hasta) });
 }
 
 /**
  * @param {string} ffmpeg
  * @param {Caso} caso
  */
-async function leerFragmento(ffmpeg, { fragmento }) {
+async function leerFragmento(ffmpeg, { idEmpresa, idSenal, fragmento }) {
   const { archivo, inicio } = /** @type {NonNullable<Caso['fragmento']>} */ (fragmento);
-  return unirHuellas([await generarHuella({ ffmpeg, archivo: path.join(RUTAS.streaming, archivo), inicio })]);
+  return unirHuellas([await generarHuella({ ffmpeg, archivo: path.join(RUTAS.streaming, archivo), idEmpresa, idSenal, inicio })]);
 }
